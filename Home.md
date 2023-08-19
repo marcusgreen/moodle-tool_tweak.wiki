@@ -1,4 +1,3 @@
-Welcome to the moodle-tool_tweak wiki!
 
 ## What it does
 The Moodle tweak tool plugin allows administrators to create "mini themes" or tweaks to the output., that can be applied by teachers to activities that allow tags to be assigned to them. For example if you had a tweak called big-question-font you could add the matching tag to an instance of quiz and it would increase the size of the question font for that quiz. It can be applied selectively to user accounts depending on what cohort they are a members.
