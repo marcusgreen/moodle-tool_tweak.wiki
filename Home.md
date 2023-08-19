@@ -1,0 +1,51 @@
+Welcome to the moodle-tool_tweak wiki!
+
+## What it does
+The Moodle tweak tool plugin allows administrators to create "mini themes", that can be applied by teachers to activities that allow tags to be assigned to them. For example if you had a tweak called big-question-font you could add the matching tag to an instance of quiz and it would increase the size of the question font for that quiz.
+
+It allows the addition of CSS, Javascript and HTML to the end of a Moodle page. The CSS can modify appearance (e.g. change the font size of a div based on id or name, and the javascript can change behaviour and appearence, e.g. hide or move items and show popups.
+
+The code for this plugin is available under the GPL License from https://github.com/marcusgreen/moodle-tool_tweak
+
+## Why it was created.
+
+It was designed with the quiz module in mind and is strongly influenced by the work of Dominique Bauer who has over many years created javascript snippets to alter behaviour and appearance of Moodle for users, particularly of the quiz. You can see Dominiques work at https://dynamiccourseware.org/. 
+
+The drawback to adding arbitrary javascript is that it is easy to get wrong and requires an understanding of Moodle and javascript beyond many teachers. This plugin allows non technical people to simply add one or more tags to an activity and the pre-defined script will be applied to the selected page.
+
+## Who created it
+It was created by Marcus Green, creator of the Gapfill and Wordselect question types with over 20 years of experience with Moodle. Currently employed by Moodle certified Partner Catalyst EU. I feel privileged to work for them as they are incredibly knowledgable about Moodle and focused on Free/Libre code. For consulting, hosting and more go to https://www.catalyst-eu.net. More about me here https://examulator.com/marcus/
+
+## Who can create tweaks?
+Admin access is required to add/edit/delete tweak, the editing interface can be found from Moodle root at admin/tool/tweak/db/tweak_edit.php
+Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of tweaks will be created allowing non experts to add them.
+
+To help with this, tweaks can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply tweaks by adding the matching tag, however they will need to know the tag names. 
+
+## Examples?
+
+To change the text of quiz questions to be large and green this could be added to the CSS box of a tweak.
+
+```css
+.que .qtext {
+  	font-size:2em;
+  	color:green;
+}
+```
+Dominique Bauer has a script for the quiz that adds a "Are you sure" box when
+you click the next button.
+https://dynamiccourseware.org/course/view.php?id=77&section=28
+
+## Limitations
+
+These tweaks will NOT work with the Mobile app as it uses a different way to manage output.
+
+Although I describe it as a "mini theme", it cannot do many/most things a theme can do, e.g. override a renderer.
+
+The tweaks plugin has only been tested against Moodle Core boost theme, your experience may vary with other themes, though I cannot
+imagine a theme where it will not work at all.
+
+It was created and tested under Moodle 4.1. However it should work with all recent versions of Moodle.
+
+## Performance
+The plugin uses the https://docs.moodle.org/dev/Output_callbacks#before_footer callback which means additional processing to every page. When the first page is visited a database call to get a unique list of all tweaks available. It then checks to see if there is a tweak for that page. The list of available tweaks is stored in a user session cache. This means that on every subsequent page request during a session, no database call is required for pages that do not have a tweak associated. This mitigates any performance overhead.
