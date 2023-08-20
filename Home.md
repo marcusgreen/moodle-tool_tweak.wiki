@@ -35,6 +35,9 @@ Dominique Bauer has a script for the quiz that adds a "Are you sure" box when
 you click the next button.
 https://dynamiccourseware.org/course/view.php?id=77&section=28
 
+![settings](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/c1c910d7-a872-45fb-9510-e1b52d4086f7)
+
+
 ## Limitations
 
 These tweaks will NOT work with the Mobile app as it uses a different way to manage output.
