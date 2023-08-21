@@ -52,4 +52,8 @@ imagine a theme where it will not work at all.
 It was created and tested under Moodle 4.2. However it should work with all recent versions of Moodle.
 
 ## Performance
-The plugin uses the https://docs.moodle.org/dev/Output_callbacks#before_footer callback which means additional processing to every page. When the first page is visited a database call to get a unique list of all tweaks available. It then checks to see if there is a tweak for that page. The list of available tweaks is stored in a user session cache. 
+The plugin uses the 
+
+https://docs.moodle.org/dev/Output_callbacks#before_footer 
+
+callback which means additional processing to every page. When the first page is visited a database call to get a unique list of all tweaks available. It then checks to see if there is a tweak for that page. The list of available tweaks is stored in a user session cache.  After the first page visit each subsequent visit results in two database calls.
