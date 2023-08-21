@@ -37,6 +37,9 @@ https://dynamiccourseware.org/course/view.php?id=77&section=28
 
 ![settings](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/c1c910d7-a872-45fb-9510-e1b52d4086f7)
 
+## Testing
+
+When creating a new tweak be aware that tweaks are cached for the user.
 
 ## Limitations
 
