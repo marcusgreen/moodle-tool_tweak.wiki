@@ -1,8 +1,8 @@
 
 ## What it does
-The Moodle tweak tool plugin allows administrators to create "mini themes" or tweaks to the output., that can be applied by teachers to activities that allow tags to be assigned to them. For example if you had a tweak called big-question-font you could add the matching tag to an instance of quiz and it would increase the size of the question font for that quiz. It can be applied selectively to user accounts depending on what cohorts they are in.
+The Moodle tweak tool plugin allows administrators to create tweaks to the output. These can be applied on various parameter. For instance you can remove some non essential elements to a form based on membership of a cohort (site wide groups). Teachers can add a tweak to an instance of a plugin by adding a tag. . For example if you had a tweak called big-question-font you could add the matching tag to an instance of quiz and it would increase the size of the question font for that quiz. 
 
-It allows the addition of CSS, Javascript and HTML to the end of a Moodle page. The CSS can modify appearance (e.g. change the font size of a div based on id or name, and the javascript can change behaviour and appearence, e.g. hide or move items and show popups.
+The implementation adds CSS, Javascript and HTML to the end of a Moodle page. The CSS can modify appearance (e.g. change the font size of a div based on id or name, and the javascript can change behaviour and appearance, e.g. hide or move items and show popups.
 
 The code for this plugin is available under the GPL License from https://github.com/marcusgreen/moodle-tool_tweak
 
