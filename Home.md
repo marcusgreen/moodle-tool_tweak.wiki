@@ -1,3 +1,4 @@
+# Moodle Page Tweak
 
 ## What it does
 The Moodle tweak tool plugin allows administrators to create tweaks to the output. These can be applied on various parameter. For instance you can remove some non essential elements to a form based on membership of a cohort (site wide groups). Teachers can add a tweak to an instance of a plugin by adding a tag. . For example if you had a tweak called big-question-font you could add the matching tag to an instance of quiz and it would increase the size of the question font for that quiz. 
