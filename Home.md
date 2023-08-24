@@ -48,10 +48,13 @@ These tweaks will NOT work with the Mobile app as it uses a different way to man
 
 It might be possible to make a Moodle site less secure with a tweak, consider that when creating new ones.
 
-Although I describe it as a "mini theme", it cannot do many/most things a theme can do, e.g. override a renderer.
+It cannot insert php code into a page for execution.
+
+It has not been tested with and probably will not work with Lockdown browser
 
 The tweaks plugin has only been tested against Moodle Core boost theme, your experience may vary with other themes, though I cannot
 imagine a theme where it will not work at all.
+
 
 It was created and tested under Moodle 4.2. However it should work with all recent versions of Moodle.
 
