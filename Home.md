@@ -58,6 +58,9 @@ imagine a theme where it will not work at all.
 
 It was created and tested under Moodle 4.2. However it should work with all recent versions of Moodle.
 
+## Export and Import
+Individual tweaks can be exported from the editing page to json format. These can then be imported into another installation of that has the plugin installed. All tweaks from an install can be exported. 
+
 ## Performance
 The plugin uses the 
 
