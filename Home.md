@@ -20,7 +20,7 @@ It was created by Marcus Green, creator of the Gapfill and Wordselect question t
 Admin access is required to add/edit/delete tweak, the editing interface can be found from Moodle root at admin/tool/tweak/db/tweak_edit.php
 Knowledge of HTML/CSS/Javascript is required. However it is hoped that a body of tweaks will be created allowing non experts to add them.
 
-To help with this, tweaks can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply tweaks by adding the matching tag, however they will need to know the tag names. 
+To help with this, tweaks can be imported/and exported as plain text/json files by an admin with web access. Anyone with the ability to create instances of activities can apply tweaks by adding the matching tag. For example a normal (editing) teacher who wanted to create a quiz but with a large font size  p (paragraph) text could add a tag called  tweak-large-text to the instance. Assuming that tweak existed it would be applied to that quiz instance.
 
 ## Examples?
 
