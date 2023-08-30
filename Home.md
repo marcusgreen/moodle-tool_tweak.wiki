@@ -60,6 +60,8 @@ It was created and tested under Moodle 4.2. However it should work with all rece
 
 ## Export and Import
 Individual tweaks can be exported from the editing page to json format. These can then be imported into another installation of that has the plugin installed. All tweaks from an install can be exported. 
+![import_export_json](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/c3fb4828-1112-4775-8cee-4607866be1ec)
+
 
 ## Performance
 The plugin uses the 
