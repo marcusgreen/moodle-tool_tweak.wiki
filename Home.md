@@ -39,6 +39,9 @@ https://dynamiccourseware.org/course/view.php?id=77&section=28
 ![settings](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/c1c910d7-a872-45fb-9510-e1b52d4086f7)
 
 ## Create and edit a tweak
+
+Content can be added to a tweak through CSS, Javascript or HTML. The editing fields are enhanced with CodeMirror to enable colour syntax highlighting and popup "intellisense", to offer selectable options.
+
 ![tweak_edit](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/46b0dbe7-7542-42fa-a7f0-83f5749402a2)
 
 
