@@ -42,6 +42,8 @@ https://dynamiccourseware.org/course/view.php?id=77&section=28
 
 Tweaks can be filtered on pagetype,tag,profile field and cohort membership.
 
+profile fields must be of checkbox type. They can be added through the url yourmoodle ..../user/profile/index.php
+
 
 ![filter_criteria](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/9406d3ef-367d-4231-94d4-528bc92853c2)
 
