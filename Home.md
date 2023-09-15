@@ -53,6 +53,15 @@ Content can be added to a tweak through CSS, Javascript or HTML. The editing fie
 
 ![tweak_edit](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/46b0dbe7-7542-42fa-a7f0-83f5749402a2)
 
+## Ideas for tweaks
+
+Modify multiple choice questions so only a set number of items can be checked and if additional boxes are checked others become unchecked.
+
+When creating a multiple choice question (no version), set the first item to have 100% of marks (as this is a common default)
+
+Make a quiz much more beautiful
+
+Modify buttons so they include an icon (like with H5p)
 
 ## Testing
 
@@ -61,6 +70,8 @@ When creating a new tweak be aware that tweaks are cached for the user.
 ## Limitations
 
 These tweaks will NOT work with the Mobile app as it uses a different way to manage output.
+
+Users can modify how javascript works, do not assume any degree of security within a tweak
 
 It might be possible to make a Moodle site less secure with a tweak, consider that when creating new ones.
 
