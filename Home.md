@@ -53,6 +53,12 @@ Content can be added to a tweak through CSS, Javascript or HTML. The editing fie
 
 ![tweak_edit](https://github.com/marcusgreen/moodle-tool_tweak/assets/732202/46b0dbe7-7542-42fa-a7f0-83f5749402a2)
 
+If you have a preferred IDE such as VSCode it may make sense to add a link to the source in the html line e.g. pointing to a file in the root of your moodle
+
+/var/www/html/moodle/tweak.js
+
+Which will be pulled in according to the tweak record and then you get the advantage of a full IDE rather than the codemirror tweaks to the moodle form.
+
 ## Ideas for tweaks
 
 Modify multiple choice questions so only a set number of items can be checked and if additional boxes are checked others become unchecked.
